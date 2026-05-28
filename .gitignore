@@ -2,9 +2,9 @@
 PROFILE.md
 
 # Generated outputs — contain real company evaluations
-offers/
-reports/
-scratch/
+offers/*
+reports/*
+scratch/*
 
 # Allow example files
 !offers/example-offer.md
